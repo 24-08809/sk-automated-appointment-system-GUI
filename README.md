@@ -371,34 +371,51 @@ Insert screenshots of the actual running application in this section.
 **1. Welcome/Login Screen**
 
 Shows the system title, user information fields, role selection, and Continue to Dashboard button.
+<img width="1917" height="1077" alt="Login" src="https://github.com/user-attachments/assets/8913165f-56a2-40c0-8317-33f4ff104607" />
+
+
 
 **2. Resident Dashboard**
 
 Shows the available tabs for booking appointments, viewing appointments, and checking services and announcements.
+<img width="1903" height="1077" alt="Resident" src="https://github.com/user-attachments/assets/5ace12c0-b920-4e7b-b3e8-ffc0a770a15f" />
+
 
 **3. Appointment Booking Screen**
 
 Shows the form used by residents to submit an appointment request.
+<img width="1918" height="1078" alt="Appointment" src="https://github.com/user-attachments/assets/04d19069-d84e-4379-a64b-167f86166fc8" />
+
 
 **4. My Appointments Screen**
 
 Shows the resident's submitted appointment records.
+<img width="1917" height="1077" alt="my appointment" src="https://github.com/user-attachments/assets/88c8ec32-dc59-4bf3-8087-c6079844d792" />
+
 
 **5. SK Official Dashboard**
 
 Shows the appointment management, service management, announcements, and residents tabs.
+<img width="1888" height="1073" alt="SK OFFI" src="https://github.com/user-attachments/assets/181d5ff5-df90-4039-b5f0-66a3bcc70027" />
+
 
 **6. Service Management Screen**
 
 Shows the available services and the Add Service function.
+<img width="1901" height="1078" alt="Service Management" src="https://github.com/user-attachments/assets/a9a5b49c-627c-4dbd-8dbf-632976c90cc7" />
+
 
 **7. Announcement Management Screen**
 
 Shows the announcements and the Publish Announcement function.
+<img width="1915" height="1078" alt="Announcement Management" src="https://github.com/user-attachments/assets/b059abf3-3dff-4add-a6d4-778621383d84" />
+
 
 **8. Staff Dashboard**
 
 Shows the appointment and resident record tabs available to staff.
+<img width="1910" height="1078" alt="STAFF" src="https://github.com/user-attachments/assets/98c66332-a406-40bf-8e5d-9ce88489ab6f" />
+
 
 ## Author and Acknowledgement
 
@@ -411,7 +428,7 @@ This program was developed as a project requirement for the Object-Oriented Prog
 **Course:** Object-Oriented Programming
 
 **Developers:**
-- Add the names of the project members here.
+- 
 
 Special thanks to our instructor for providing guidance and knowledge about Object-Oriented Programming concepts throughout the development of this project.
 
