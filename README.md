@@ -428,7 +428,12 @@ This program was developed as a project requirement for the Object-Oriented Prog
 **Course:** Object-Oriented Programming
 
 **Developers:**
-- 
+**Lead Programmer:**
+Desepeda, Andrey 
+
+**Team Member:**
+Medrano, Angelica
+Panganiban, Jamilla B.
 
 Special thanks to our instructor for providing guidance and knowledge about Object-Oriented Programming concepts throughout the development of this project.
 
