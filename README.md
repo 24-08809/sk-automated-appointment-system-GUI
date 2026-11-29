@@ -419,23 +419,25 @@ Shows the appointment and resident record tabs available to staff.
 
 ## Author and Acknowledgement
 
+### SK Automated Appointment and Management System
+
+### Project Information
+
 This program was developed as a project requirement for the Object-Oriented Programming course.
 
-**Project Title:** SK Automated Appointment and Management System
+| **Category** | **Details** |
+|---|---|
+| **Project Title** | SK Automated Appointment and Management System |
+| **Institution** | Batangas State University |
+| **Course** | Object-Oriented Programming |
+| **Lead Programmer** | Desepeda, Andrey |
+| **Team Member 1** | Medrano, Angelica |
+| **Team Member 2** | Panganiban, Jamilla B. |
 
-**Institution:** Batangas State University
-
-**Course:** Object-Oriented Programming
-
-**Developers:**
-**Lead Programmer:**
-Desepeda, Andrey 
-
-**Team Member:**
-Medrano, Angelica
-Panganiban, Jamilla B.
+### Acknowledgment
 
 Special thanks to our instructor for providing guidance and knowledge about Object-Oriented Programming concepts throughout the development of this project.
+
 
 ## Future Enhancements
 
