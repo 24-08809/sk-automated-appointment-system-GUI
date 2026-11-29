@@ -1,1 +1,422 @@
-# sk-automated-appointment-system-GUI
+# SK Automated Appointment and Management System
+
+## Description
+
+The **SK Automated Appointment and Management System** is a Java-based desktop application designed to help residents manage their appointments with the Sangguniang Kabataan (SK). The system provides a graphical user interface where residents can submit appointment requests, view their appointments, and check available services and announcements.
+
+It also provides features for SK Officials and Staff to view and manage appointment records. SK Officials can update appointment statuses, manage services, and publish announcements, while Staff can access appointment and resident records.
+
+The program is developed using Java and applies the four main Object-Oriented Programming (OOP) principles: Encapsulation, Inheritance, Abstraction, and Polymorphism.
+
+## Object-Oriented Programming Concepts Applied
+
+The following sections explain how the four OOP principles are implemented throughout the program.
+
+### Encapsulation
+
+Encapsulation is applied by declaring class attributes as private and providing public getter and setter methods to control access to the data.
+
+**User.java**
+```java
+private final String id;
+private String name;
+private String email;
+
+public String getId() {
+    return id;
+}
+
+public String getName() {
+    return name;
+}
+
+public String getEmail() {
+    return email;
+}
+
+public void setName(String name) {
+    this.name = name;
+}
+
+public void setEmail(String email) {
+    this.email = email;
+}
+```
+
+In User.java, the attributes id, name, and email are declared as private. They cannot be accessed directly outside the class. Getter methods allow other classes to retrieve their values, while setter methods allow controlled updates to the name and email.
+
+**Appointment.java**
+```java
+private final int id;
+private final String residentName;
+private final String email;
+private final String service;
+private final LocalDate date;
+private final String purpose;
+private String status;
+
+public String getStatus() {
+    return status;
+}
+
+public void setStatus(String status) {
+    this.status = status;
+}
+```
+
+In Appointment.java, the appointment information is protected using private attributes. The getter methods provide access to appointment details, while setStatus() allows the appointment status to be updated when an SK Official changes a request.
+
+This demonstrates how encapsulation protects important system information and provides controlled access to the data.
+
+### Inheritance
+
+Inheritance allows a class to acquire the attributes and methods of another class. In this system, Resident, SKOfficial, and SKStaff inherit from the abstract User class.
+
+**Resident.java**
+```java
+public class Resident extends User {
+    private String address;
+    private String contactNumber;
+
+    public Resident(String id, String name, String email,
+                    String address, String contactNumber) {
+        super(id, name, email);
+        this.address = address;
+        this.contactNumber = contactNumber;
+    }
+}
+```
+
+The Resident class extends User, allowing it to inherit the common user information such as ID, name, and email. It also contains additional attributes specific to residents, such as address and contact number.
+
+**SKOfficial.java**
+```java
+public class SKOfficial extends User {
+    private String position;
+
+    public SKOfficial(String id, String name,
+                      String email, String position) {
+        super(id, name, email);
+        this.position = position;
+    }
+}
+```
+
+The SKOfficial class also extends User. It inherits the common user attributes and adds a position attribute that identifies the official's role.
+
+**SKStaff.java**
+```java
+public class SKStaff extends User {
+    public SKStaff(String id, String name, String email) {
+        super(id, name, email);
+    }
+}
+```
+
+The SKStaff class inherits the common information and methods from User without needing to rewrite the same attributes and methods.
+
+Through inheritance, the system avoids unnecessary code repetition and organizes different user types under one parent class.
+
+### Abstraction
+
+Abstraction is implemented through the abstract User class. It provides common information and defines a method that must be implemented by its subclasses.
+
+**User.java**
+```java
+public abstract class User {
+    private final String id;
+    private String name;
+    private String email;
+
+    public User(String id, String name, String email) {
+        this.id = id;
+        this.name = name;
+        this.email = email;
+    }
+
+    public abstract String getRole();
+}
+```
+
+The User class is declared abstract, which means it cannot be instantiated directly. Instead, it serves as a general parent class for Resident, SKOfficial, and SKStaff.
+
+The abstract getRole() method defines a common behavior that every subclass must provide. The User class establishes what information and behavior user types share without specifying the exact role returned by each subclass.
+
+This makes the program more organized and allows different user types to follow the same structure.
+
+### Polymorphism
+
+Polymorphism allows different classes to provide their own implementation of the same method. In this system, the subclasses override the getRole() method inherited from User.
+
+**Resident.java**
+```java
+@Override
+public String getRole() {
+    return "Resident";
+}
+```
+
+**SKOfficial.java**
+```java
+@Override
+public String getRole() {
+    return "SK Official";
+}
+```
+
+**SKStaff.java**
+```java
+@Override
+public String getRole() {
+    return "Staff";
+}
+```
+
+Each subclass provides its own implementation of getRole(), depending on the type of user.
+
+The polymorphism is demonstrated in Main.java:
+
+```java
+JLabel welcome = new JLabel(
+    " " + currentUser.getName()
+    + "  |  " + currentUser.getRole() + " "
+);
+```
+
+Although currentUser is declared using the User type, the program calls the overridden getRole() method of the actual object assigned to it. This allows the system to display the correct user role without requiring separate code for every user type.
+
+Therefore, polymorphism helps the system handle different user roles through a common parent class and method.
+
+## Program Structure
+
+### Main Class (Main.java)
+
+**ROLE:** Main controller and graphical user interface of the system.
+
+**RESPONSIBILITIES:**
+- Displays the welcome and login screen.
+- Allows users to select their role.
+- Displays the appropriate dashboard based on the selected role.
+- Handles appointment booking and viewing.
+- Provides appointment management for SK Officials and Staff.
+- Handles service and announcement management.
+- Displays resident records.
+
+**RELATIONSHIPS:**
+- Uses User, Resident, SKOfficial, and SKStaff.
+- Creates and manages Appointment objects.
+- Uses ArrayList through List collections to store appointments, services, and announcements.
+
+### User Class (User.java)
+
+**ROLE:** Abstract parent class for all system users.
+
+**DATA:**
+- ID
+- Name
+- Email
+
+**RESPONSIBILITIES:**
+- Stores common user information.
+- Provides getter and setter methods.
+- Declares the abstract getRole() method.
+
+**RELATIONSHIP:**
+- Parent class of Resident, SKOfficial, and SKStaff.
+
+### Resident Class (Resident.java)
+
+**ROLE:** Represents residents who use the system to request appointments.
+
+**DATA:**
+- Address
+- Contact Number
+
+**RESPONSIBILITIES:**
+- Inherits common user information.
+- Provides resident-specific information.
+- Returns the Resident role.
+
+**RELATIONSHIP:**
+- Extends User.
+
+### SKOfficial Class (SKOfficial.java)
+
+**ROLE:** Represents SK Officials who manage system records and services.
+
+**DATA:**
+- Position
+
+**RESPONSIBILITIES:**
+- Inherits common user information.
+- Provides the official's position.
+- Returns the SK Official role.
+
+**RELATIONSHIP:**
+- Extends User.
+
+### SKStaff Class (SKStaff.java)
+
+**ROLE:** Represents staff members who access appointment and resident records.
+
+**RESPONSIBILITIES:**
+- Inherits common user information.
+- Returns the Staff role.
+
+**RELATIONSHIP:**
+- Extends User.
+
+### Appointment Class (Appointment.java)
+
+**ROLE:** Represents an appointment submitted by a resident.
+
+**DATA:**
+- Appointment ID
+- Resident Name
+- Email
+- Service
+- Appointment Date
+- Purpose
+- Status
+
+**RESPONSIBILITIES:**
+- Stores appointment information.
+- Provides getter methods for appointment details.
+- Allows the appointment status to be updated.
+
+**RELATIONSHIP:**
+- Used by Main.java to create, display, and manage appointment records.
+
+## How to Run the Program
+
+### PREREQUISITES
+
+1. Make sure Java Development Kit (JDK) is installed on your computer.
+2. Open a terminal and check the Java installation:
+
+```bash
+java -version
+javac -version
+```
+
+3. Make sure Visual Studio Code is installed.
+
+### RUNNING THE PROGRAM
+
+1. Download and extract the project ZIP file.
+2. Open Visual Studio Code.
+3. Select **File**, then **Open Folder**.
+4. Select the SK-Automated-Appointment-Java-GUI project folder.
+5. Open the integrated terminal.
+6. Navigate to the source folder:
+
+```powershell
+cd src
+```
+
+7. Compile all Java source files:
+
+```powershell
+javac *.java
+```
+
+8. After successful compilation, run the application:
+
+```powershell
+java Main
+```
+
+9. The SK Automated Appointment System graphical interface should appear.
+
+## How to Navigate the Program
+
+### 1. Welcome/Login Screen
+- Enter your full name and email address.
+- Select your user role: Resident, SK Official, or Staff.
+- Enter the additional information requested by the screen.
+- Click Continue to Dashboard.
+
+### 2. Resident Dashboard
+- Book Appointment – Submit an appointment request.
+- My Appointments – View submitted appointment records.
+- Services & Announcements – View available services and announcements.
+
+### 3. Appointment Booking
+- Enter the resident's name and email.
+- Select an available service.
+- Enter the appointment date using YYYY-MM-DD format.
+- Provide the purpose of the appointment.
+- Click Submit Appointment.
+
+### 4. SK Official Dashboard
+- Appointments – View appointment requests and update their statuses.
+- Manage Services – Add available SK services.
+- Announcements – Publish announcements.
+- Residents – View resident records associated with appointments.
+
+### 5. Staff Dashboard
+- Appointments – View appointment records.
+- Residents – View resident records.
+
+### 6. Appointment Status Management
+SK Officials can select an appointment and update its status to:
+- Pending
+- Approved
+- Rejected
+
+## Sample Output
+
+Insert screenshots of the actual running application in this section.
+
+**1. Welcome/Login Screen**
+
+Shows the system title, user information fields, role selection, and Continue to Dashboard button.
+
+**2. Resident Dashboard**
+
+Shows the available tabs for booking appointments, viewing appointments, and checking services and announcements.
+
+**3. Appointment Booking Screen**
+
+Shows the form used by residents to submit an appointment request.
+
+**4. My Appointments Screen**
+
+Shows the resident's submitted appointment records.
+
+**5. SK Official Dashboard**
+
+Shows the appointment management, service management, announcements, and residents tabs.
+
+**6. Service Management Screen**
+
+Shows the available services and the Add Service function.
+
+**7. Announcement Management Screen**
+
+Shows the announcements and the Publish Announcement function.
+
+**8. Staff Dashboard**
+
+Shows the appointment and resident record tabs available to staff.
+
+## Author and Acknowledgement
+
+This program was developed as a project requirement for the Object-Oriented Programming course.
+
+**Project Title:** SK Automated Appointment and Management System
+
+**Institution:** Batangas State University
+
+**Course:** Object-Oriented Programming
+
+**Developers:**
+- Add the names of the project members here.
+
+Special thanks to our instructor for providing guidance and knowledge about Object-Oriented Programming concepts throughout the development of this project.
+
+## Future Enhancements
+
+Future improvements may include database integration to permanently store appointment records, secure login and authentication for different user roles, appointment notifications, and additional features for managing resident information and SK services.
+
+The system may also be improved by adding more functions to the Staff dashboard and enhancing the graphical interface to provide a better user experience.
