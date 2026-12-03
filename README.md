@@ -1,6 +1,6 @@
 # SK Automated Appointment and Management System
 
-## Description
+## 📌 Project Description
 
 The **SK Automated Appointment and Management System** is a Java-based desktop website designed to help residents manage their appointments with the Sangguniang Kabataan (SK). The system provides a graphical user interface where residents can submit appointment requests, view their appointments, and check available services and announcements.
 
@@ -10,11 +10,11 @@ The program is developed using Java and applies the four main Object-Oriented Pr
 
 ## 🎯 Problem Being Addressed
 
-### The SK Automated Appointment System aims to address the difficulties encountered by the Sangguniang Kabataan (SK) in managing appointments, youth records, and community announcements. The traditional manual process of scheduling appointments can lead to delays, scheduling conflicts, and inconvenience for residents who need to visit the SK office. Additionally, collecting and organizing Katipunan ng Kabataan (KK) profiling information manually can be time-consuming and may result in incomplete or disorganized records. Important announcements about SK programs, activities, events, and other community updates may also fail to reach the youth on time. Through this system, these problems can be minimized by providing an organized digital platform for appointment scheduling, KK profiling, and sharing important announcements.
+The **SK Automated Appointment System** aims to address the difficulties encountered by the Sangguniang Kabataan (SK) in managing appointments, youth records, and community announcements. The traditional manual process of scheduling appointments can lead to delays, scheduling conflicts, and inconvenience for residents who need to visit the SK office. Additionally, collecting and organizing Katipunan ng Kabataan (KK) profiling information manually can be time-consuming and may result in incomplete or disorganized records. Important announcements about SK programs, activities, events, and other community updates may also fail to reach the youth on time. Through this system, these problems can be minimized by providing an organized digital platform for appointment scheduling, KK profiling, and sharing important announcements.
 
 ## 📋 Project Objectives
 
-### The main objective of the SK Automated Appointment System is to develop a digital platform that improves the management of appointments, youth profiling, and announcements of the Sangguniang Kabataan (SK) office.
+The main objective of the **SK Automated Appointment System** is to develop a digital platform that improves the management of appointments, youth profiling, and announcements of the Sangguniang Kabataan (SK) office.
 
 Specifically, the project aims to:
 
@@ -32,11 +32,21 @@ Specifically, the project aims to:
 
 7. Support Better Decision-Making – Help SK officials use organized youth data to identify the needs and interests of the youth and develop appropriate programs and activities.
 
+## 🧑‍🤝‍🧑Target Users
+
+The SK Automated Appointment and Management System is designed for the following users:
+
+| Target Users | Description |
+|---|---|
+| **Residents** | Can submit appointment requests, view appointments, and check available services and announcements. |
+| **SK Officials** | Can manage appointment requests, update appointment statuses, manage services, and publish announcements. |
+| **SK Staff** | Can access and manage appointment records and resident information. |
+
 ## Object-Oriented Programming Concepts Applied
 
 The following sections explain how the four OOP principles are implemented throughout the program.
 
-### Encapsulation
+### 💻 Encapsulation
 
 Encapsulation is applied by declaring class attributes as private and providing public getter and setter methods to control access to the data.
 
@@ -168,7 +178,7 @@ The abstract getRole() method defines a common behavior that every subclass must
 
 This makes the program more organized and allows different user types to follow the same structure.
 
-### Polymorphism
+### 💻 Polymorphism
 
 Polymorphism allows different classes to provide their own implementation of the same method. In this system, the subclasses override the getRole() method inherited from User.
 
