@@ -40,6 +40,32 @@ The SK Automated Appointment and Management System is designed for the following
 | **SK Officials** | Can manage appointment requests, update appointment statuses, manage services, and publish announcements. |
 | **SK Staff** | Can access and manage appointment records and resident information. |
 
+## 🚀 Main Features
+
+| Feature | Description |
+|---|---|
+| 👤 **Role Selection and User Information** | Allows users to enter their name and email address and select their role as Resident, SK Official, or Staff. |
+| 📅 **Appointment Booking** | Allows residents to submit appointment requests. |
+| 🗂️ **Appointment Management** | Allows SK officials to view and update appointment statuses. |
+| 🛠️ **Service Management** | Allows SK officials to add available SK services. |
+| 📢 **Announcement Management** | Allows SK officials to publish announcements. |
+| 🧑‍🤝‍🧑 **Resident Information** | Allows SK officials and staff to view resident information. |
+| 📋 **Services and Announcements Display** | Allows residents to view available services and published announcements. |
+
+## 💻 Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| ☕ **Java** | Main programming language used to develop the application. |
+| 🖥️ **Java Swing** | Used to create the graphical user interface, including windows, buttons, forms, tables, and panels. |
+| 🎨 **Java AWT** | Used for graphical components, layouts, colors, and interface styling. |
+| 📅 **Java Time API** | Used for handling and validating appointment dates through LocalDate. |
+| 📚 **Java Collections Framework** | Uses ArrayList and List to manage appointments, services, and announcements. |
+| ⚙️ **JDK 17 or later** | Required to compile and run the application. |
+| 💻 **Visual Studio Code** | Used as the development environment. |
+| 🐙 **GitHub** | Intended platform for storing and sharing the project's source code and documentation. |
+
+
 ## Object-Oriented Programming Concepts Applied
 
 The following sections explain how the four OOP principles are implemented throughout the program.
