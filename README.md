@@ -2,7 +2,7 @@
 
 ## Description
 
-The **SK Automated Appointment and Management System** is a Java-based desktop application designed to help residents manage their appointments with the Sangguniang Kabataan (SK). The system provides a graphical user interface where residents can submit appointment requests, view their appointments, and check available services and announcements.
+The **SK Automated Appointment and Management System** is a Java-based desktop website designed to help residents manage their appointments with the Sangguniang Kabataan (SK). The system provides a graphical user interface where residents can submit appointment requests, view their appointments, and check available services and announcements.
 
 It also provides features for SK Officials and Staff to view and manage appointment records. SK Officials can update appointment statuses, manage services, and publish announcements, while Staff can access appointment and resident records.
 
