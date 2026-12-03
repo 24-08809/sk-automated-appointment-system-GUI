@@ -8,6 +8,30 @@ It also provides features for SK Officials and Staff to view and manage appointm
 
 The program is developed using Java and applies the four main Object-Oriented Programming (OOP) principles: Encapsulation, Inheritance, Abstraction, and Polymorphism.
 
+## 🎯 Problem Being Addressed
+
+### The SK Automated Appointment System aims to address the difficulties encountered by the Sangguniang Kabataan (SK) in managing appointments, youth records, and community announcements. The traditional manual process of scheduling appointments can lead to delays, scheduling conflicts, and inconvenience for residents who need to visit the SK office. Additionally, collecting and organizing Katipunan ng Kabataan (KK) profiling information manually can be time-consuming and may result in incomplete or disorganized records. Important announcements about SK programs, activities, events, and other community updates may also fail to reach the youth on time. Through this system, these problems can be minimized by providing an organized digital platform for appointment scheduling, KK profiling, and sharing important announcements.
+
+## 📋 Project Objectives
+
+### The main objective of the SK Automated Appointment System is to develop a digital platform that improves the management of appointments, youth profiling, and announcements of the Sangguniang Kabataan (SK) office.
+
+Specifically, the project aims to:
+
+1. Automate Appointment Scheduling – Allow residents and youth to request appointments online by selecting their preferred date, time, and purpose of visit.
+
+2. Improve KK Profiling – Provide a digital platform for collecting, storing, and managing the personal information and profiles of Katipunan ng Kabataan (KK) members.
+
+3. Provide an Announcement Platform – Allow SK officials to post important announcements, upcoming events, programs, activities, and other community updates.
+
+4. Organize Youth Records – Maintain accurate, accessible, and well-organized youth information for easier monitoring and planning of SK programs.
+
+5. Improve Communication – Make it easier for SK officials to share information and updates with the youth and other residents.
+
+6. Increase Efficiency and Accessibility – Reduce manual paperwork, scheduling conflicts, and waiting time while making SK services more convenient and accessible.
+
+7. Support Better Decision-Making – Help SK officials use organized youth data to identify the needs and interests of the youth and develop appropriate programs and activities.
+
 ## Object-Oriented Programming Concepts Applied
 
 The following sections explain how the four OOP principles are implemented throughout the program.
