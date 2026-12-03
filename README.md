@@ -1,8 +1,8 @@
-# SK Automated Appointment and Management System
+# 💻 SK Automated Appointment and Management System
 
 ## 📌 Project Description
 
-The **SK Automated Appointment and Management System** is a Java-based desktop website designed to help residents manage their appointments with the Sangguniang Kabataan (SK). The system provides a graphical user interface where residents can submit appointment requests, view their appointments, and check available services and announcements.
+The **SK Automated Appointment and Management System** is a Java-based desktop application designed to help residents manage their appointments with the Sangguniang Kabataan (SK). The system provides a graphical user interface where residents can submit appointment requests, view their appointments, and check available services and announcements.
 
 It also provides features for SK Officials and Staff to view and manage appointment records. SK Officials can update appointment statuses, manage services, and publish announcements, while Staff can access appointment and resident records.
 
@@ -20,17 +20,15 @@ Specifically, the project aims to:
 
 1. Automate Appointment Scheduling – Allow residents and youth to request appointments online by selecting their preferred date, time, and purpose of visit.
 
-2. Improve KK Profiling – Provide a digital platform for collecting, storing, and managing the personal information and profiles of Katipunan ng Kabataan (KK) members.
+2. Provide an Announcement Platform – Allow SK officials to post important announcements, upcoming events, programs, activities, and other community updates.
 
-3. Provide an Announcement Platform – Allow SK officials to post important announcements, upcoming events, programs, activities, and other community updates.
+3. Organize Youth Records – Maintain accurate, accessible, and well-organized youth information for easier monitoring and planning of SK programs.
 
-4. Organize Youth Records – Maintain accurate, accessible, and well-organized youth information for easier monitoring and planning of SK programs.
+4. Improve Communication – Make it easier for SK officials to share information and updates with the youth and other residents.
 
-5. Improve Communication – Make it easier for SK officials to share information and updates with the youth and other residents.
+5. Increase Efficiency and Accessibility – Reduce manual paperwork, scheduling conflicts, and waiting time while making SK services more convenient and accessible.
 
-6. Increase Efficiency and Accessibility – Reduce manual paperwork, scheduling conflicts, and waiting time while making SK services more convenient and accessible.
-
-7. Support Better Decision-Making – Help SK officials use organized youth data to identify the needs and interests of the youth and develop appropriate programs and activities.
+6. Support Better Decision-Making – Help SK officials use organized youth data to identify the needs and interests of the youth and develop appropriate programs and activities.
 
 ## 🧑‍🤝‍🧑Target Users
 
